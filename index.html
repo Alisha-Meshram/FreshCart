@@ -65,9 +65,25 @@
 
     <nav class="navbar navbar-expand-lg ">
       <div class="container-fluid">
-        <div class="departments-button">
-          <button> <a class="navbar-brand" href="#">All Departments</a></button>
+        <div class="dropdown departments-button">
+
+          <button> <a class="navbar-brand"  class="btn btn-secondary dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false" >All Departments</a>
+          
+          
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+            <li><a class="dropdown-item" href="#">Dairy, Bread &amp; Eggs</a></li>
+            <li><a class="dropdown-item" href="#">Snacks &amp; Munchies</a></li>
+            <li><a class="dropdown-item" href="#">Fruits &amp; Vegetables</a></li>
+            <li><a class="dropdown-item" href="#">Cold Drinks &amp; Juices</a></li>
+            <li><a class="dropdown-item" href="#">Breakfast &amp; Instant Food</a></li>
+            <li><a class="dropdown-item" href="#">Bakery &amp; Biscuits</a></li>
+            <li><a class="dropdown-item" href="#">Chicken, Meat &amp; Fish</a></li>
+          </ul>
+        </button>
         </div>
+
+
+   
 
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
@@ -77,7 +93,18 @@
         <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
           <div class="navbar-nav">
             <a class="nav-link " href="#">Home</a>
-            <a class="nav-link" href="#">dropdown-menu</a>
+
+            <div class="dropdown"> <a class="nav-link" class="btn btn-secondary dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">Dropdown-menu<i class="fa-solid fa-caret-down"></i></a>
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </div>
+
+
+
+
             <a class="nav-link" href="#">Mega Menu</a>
             <a class="nav-link" href="#">Dashboard</a>
           </div>
@@ -98,6 +125,7 @@
       </div>
       <div class="carousel-inner">
         <div class="carousel-item active">
+
           <img src="img/slide-1.jpg" class="d-block w-100" alt="...">
           <div class="carousel-caption ">
 
@@ -174,7 +202,7 @@
               <span class="font-bold">30%</span>
               Off
             </p>
-            <button class="btn mt-1">Shop Now</button>
+            <button class="btn  mt-1">Shop Now</button>
           </div>
         </div>
       </div>
@@ -199,268 +227,268 @@
 
   <!-- Products -->
 
-<section id="product" class="m-5">
+  <section id="product" class="m-5">
     <h2 class="my-5">Popular Products</h2>
-<div class=" row  g-4 row-cols-1 row-cols-sm-1 row-cols-md-2 row-cols-lg-5 product-content">
+    <div class=" row  g-4 row-cols-1 row-cols-sm-1 row-cols-md-2 row-cols-lg-5 product-content">
 
 
-<!-- product 1 -->
-    <div class="col ">
-<div class="product-card h-100 p-3">
+      <!-- product 1 -->
+      <div class="col ">
+        <div class="product-card h-100 p-3">
 
-<span class=" bg-danger text-light">Sale</span>
+          <span class=" bg-danger text-light">Sale</span>
 
 
-      <img src="img/product-img-1.jpg" class="img-fluid" alt="">
-   
- 
-      <div class="product-caption">
-        <small>Snack &amp;
-          Munchies</small>
-          <h3 class="mt-2">Haldiram's Sev Bhujia</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span>4.5
-              (149)</span>
+          <img src="img/product-img-1.jpg" class="img-fluid" alt="">
+
+
+          <div class="product-caption">
+            <small>Snack &amp;
+              Munchies</small>
+            <h3 class="mt-2">Haldiram's Sev Bhujia</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>4.5
+                (149)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$18 $24</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
           </div>
+        </div>
+      </div>
+      <!-- product 2 -->
+      <div class=" col">
+        <div class=" product-card h-100 p-3">
 
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$18 $24</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+          <span class="text-light" style="background-color: #0aad0a;">14%</span>
+          <img src="img/product-img-2.jpg" class="img-fluid" alt="">
+          <div class="product-caption">
+            <small>Bakery & Biscuits</small>
+            <h3>NutriChoice Digestive</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>4.5
+                (25)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$24</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
           </div>
+        </div>
+      </div>
+      <!-- product 3 -->
+      <div class="col">
+        <div class=" product-card h-100 p-3">
+
+
+          <img src="img/product-img-3.jpg" class="img-fluid mt-4" alt="">
+          <div class="product-caption">
+            <small>Bakery & Biscuits</small>
+            <h3>Cadbury 5 Star Chocolate</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>5
+                (469)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$32</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- product 4 -->
+      <div class="col">
+        <div class=" product-card h-100 p-3">
+          <span class=" bg-danger text-light">Hot</span>
+          <img src="img/product-img-4.jpg" class="img-fluid" alt="">
+          <div class="product-caption">
+            <small>Snack &amp;
+              Munchies</small>
+            <h3>Onion Flavour Potato</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>3
+                (456)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$3</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- product 5 -->
+      <div class="col">
+        <div class=" product-card h-100 p-3">
+          <img src="img/product-img-5.jpg" class="img-fluid  mt-4" alt="">
+          <div class="product-caption">
+            <small>Instant Food</small>
+            <h3>Salted Instant Popcorn</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>4.5
+                (39)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$13 $18</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- product 6 -->
+      <div class="col">
+        <div class=" product-card h-100 p-3">
+          <span class=" bg-danger text-light">Sale</span>
+          <img src="img/product-img-6.jpg" class="img-fluid" alt="">
+          <div class="product-caption">
+            <small>Dairy, Bread & Eggs</small>
+            <h3>Blueberry Greek Yogurt</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span> 4.5
+                (189)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$18 $24</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- product 7 -->
+      <div class="col">
+        <div class=" product-card h-100 p-3">
+          <img src="img/product-img-7.jpg" class="img-fluid  mt-4" alt="">
+          <div class="product-caption">
+            <small>Snack &amp;
+              Munchies</small>
+            <h3>Haldiram's Sev Bhujia</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>4.5
+                (149)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$18 $24</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- product 8 -->
+      <div class="col">
+        <div class=" product-card h-100 p-3">
+          <img src="img/product-img-8.jpg" class="img-fluid  mt-4" alt="">
+          <div class="product-caption">
+            <small>Dairy, Bread & Eggs</small>
+            <h3>Britannia Cheese Slices</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>5
+                (345)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$24</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- product 9 -->
+      <div class="col">
+        <div class=" product-card h-100 p-3">
+          <img src="img/product-img-9.jpg" class="img-fluid  mt-4" alt="">
+          <div class="product-caption">
+            <small>Instant Food</small>
+            <h3>Kellogg's Original Cereals</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>4
+                (90)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$32 $35</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- product 10 -->
+      <div class="col">
+        <div class=" product-card h-100 p-3">
+          <img src="img/product-img-10.jpg" class="img-fluid  mt-4" alt="">
+          <div class="product-caption">
+            <small>Snack &amp;
+              Munchies</small>
+            <h3>Slurrp Millet Chocolate</h3>
+            <div class="icon">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>4.5
+                (90)</span>
+            </div>
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$18 $24</h6>
+              <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-    </div>
-    <!-- product 2 -->
-    <div class=" col">
-      <div class=" product-card h-100 p-3">
-
-        <span class="text-light" style="background-color: #0aad0a;">14%</span>
-      <img src="img/product-img-2.jpg" class="img-fluid"  alt="">
-      <div class="product-caption">
-        <small>Bakery & Biscuits</small>
-          <h3>NutriChoice Digestive</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span>4.5
-              (25)</span>
-          </div>
-
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$24</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
-          </div>
-      </div>
-    </div>
-    </div>
-    <!-- product 3 -->
-    <div class="col">
-<div class=" product-card h-100 p-3">
-
-
-      <img src="img/product-img-3.jpg" class="img-fluid mt-4"  alt="">
-      <div class="product-caption">
-        <small>Bakery & Biscuits</small>
-          <h3>Cadbury 5 Star Chocolate</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span>5
-              (469)</span>
-          </div>
-
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$32</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
-          </div>
-      </div>
-    </div>
-  </div>
-    <!-- product 4 -->
-    <div class="col">
-      <div class=" product-card h-100 p-3">
-        <span class=" bg-danger text-light">Hot</span>
-      <img src="img/product-img-4.jpg" class="img-fluid"  alt="">
-      <div class="product-caption">
-        <small>Snack &amp;
-          Munchies</small>
-          <h3>Onion Flavour Potato</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span>3
-              (456)</span>
-          </div>
-
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$3</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
-          </div>
-      </div>
-    </div>
-    </div>
-    <!-- product 5 -->
-    <div class="col">
-      <div class=" product-card h-100 p-3">
-      <img src="img/product-img-5.jpg" class="img-fluid  mt-4"  alt="">
-      <div class="product-caption">
-        <small>Instant Food</small>
-          <h3>Salted Instant Popcorn</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span>4.5
-              (39)</span>
-          </div>
-
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$13 $18</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
-          </div>
-      </div>
-    </div>
-    </div>
-    <!-- product 6 -->
-    <div class="col">
-      <div class=" product-card h-100 p-3">
-        <span class=" bg-danger text-light">Sale</span>
-      <img src="img/product-img-6.jpg" class="img-fluid"  alt="">
-      <div class="product-caption">
-        <small>Dairy, Bread & Eggs</small>
-          <h3>Blueberry Greek Yogurt</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span> 4.5
-            (189)</span>
-          </div>
-
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$18 $24</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
-          </div>
-      </div>
-    </div>
-    </div>
-    <!-- product 7 -->
-    <div class="col">
-      <div class=" product-card h-100 p-3">
-      <img src="img/product-img-7.jpg" class="img-fluid  mt-4"  alt="">
-      <div class="product-caption">
-        <small>Snack &amp;
-          Munchies</small>
-          <h3>Haldiram's Sev Bhujia</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span>4.5
-              (149)</span>
-          </div>
-
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$18 $24</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
-          </div>
-      </div>
-    </div>
-    </div>
-    <!-- product 8 -->
-    <div class="col">
-      <div class=" product-card h-100 p-3">
-      <img src="img/product-img-8.jpg" class="img-fluid  mt-4"  alt="">
-      <div class="product-caption">
-        <small>Dairy, Bread & Eggs</small>
-          <h3>Britannia Cheese Slices</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span>5
-              (345)</span>
-          </div>
-
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$24</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
-          </div>
-      </div>
-    </div>
-    </div>
-    <!-- product 9 -->
-    <div class="col">
-      <div class=" product-card h-100 p-3">
-      <img src="img/product-img-9.jpg" class="img-fluid  mt-4"  alt="">
-      <div class="product-caption">
-        <small>Instant Food</small>
-          <h3>Kellogg's Original Cereals</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span>4
-              (90)</span>
-          </div>
-
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$32 $35</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
-          </div>
-      </div>
-    </div>
-    </div>
-    <!-- product 10 -->
-    <div class="col">
-      <div class=" product-card h-100 p-3">
-      <img src="img/product-img-10.jpg" class="img-fluid  mt-4"  alt="">
-      <div class="product-caption">
-        <small>Snack &amp;
-          Munchies</small>
-          <h3>Slurrp Millet Chocolate</h3>
-          <div class="icon">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-            <span>4.5
-              (90)</span>
-          </div>
-
-          <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-            <h6 class="p-1">$18 $24</h6>
-            <button class="btn btn-sm"><i class="fa-solid fa-plus"></i>&nbsp; Add</button>
-          </div>
-      </div>
-    </div>
-  </div>
-  </div>
 
   </section>
 
@@ -470,117 +498,290 @@
     <h2 class="my-5">Daily Best Sells</h2>
     <div class="row g-4">
       <div class=" col-sm-12 col-md-3">
-<div class="card h-100 position-relative">
-<img src="img/banner-deal.jpg" class="h-100" class="img-fluid" alt="">
-<div class="card-body position-absolute my-3">
-  <h1 class="text-light">100% Organic Coffee Beans.</h1>
-  <p class="text-light">Get the best deal before close.</p>
-  <button class="btn">
-    Shop Now <i class="fa-solid fa-arrow-right"></i>
+        <div class="card h-100 position-relative">
+          <img src="img/banner-deal.jpg" class="h-100" class="img-fluid" alt="">
+          <div class="card-body position-absolute my-3">
+            <h1 class="text-light">100% Organic Coffee Beans.</h1>
+            <p class="text-light">Get the best deal before close.</p>
+            <button class="btn">
+              Shop Now <i class="fa-solid fa-arrow-right"></i>
 
-  </button>
-</div>
+            </button>
+          </div>
 
-</div>
+        </div>
       </div>
       <div class="col-sm-12 col-md-3">
         <div class="card h-100 ">
-          <img src="img/product-img-11.jpg" class="img-fluid  mt-4"  alt="">
+          <img src="img/product-img-11.jpg" class="img-fluid  mt-4" alt="">
           <div class="card-body">
             <small>Tea, Coffee & Drinks
             </small>
-              <h3>Roast Ground Coffee</h3>
-             
-    
-              <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-                <h6 class="p-1">$18 $24</h6>
-                <div class="icon">
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star-half-stroke"></i>
-                  <span>4.5
-                    </span>
-                </div>
-               
+            <h3>Roast Ground Coffee</h3>
+
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$18 $24</h6>
+              <div class="icon">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+                <span>4.5
+                </span>
               </div>
-               <button class="btn w-100"><i class="fa-solid fa-plus"></i>&nbsp; Add to Cart </button>
-               <div class="count-down d-flex justify-content-between mt-3 m-2">
-                <p> 1101 <br> <span>Days</span> </p>
-                <p> 0 <br> <span>Hours</span></p>
-                <p> 41 <br> <span>Min</span></p>
-                <p> 2 <br> <span>Sec</span></p>
+
+            </div>
+            <button class="btn w-100"><i class="fa-solid fa-plus"></i>&nbsp; Add to Cart </button>
+            <div class="count-down d-flex justify-content-between mt-3 m-2">
+              <p> 1101 <br> <span>Days</span> </p>
+              <p> 0 <br> <span>Hours</span></p>
+              <p> 41 <br> <span>Min</span></p>
+              <p> 2 <br> <span>Sec</span></p>
             </div>
           </div>
         </div>
       </div>
       <div class=" col-sm-12 col-md-3">
         <div class="card h-100 ">
-          <img src="img/product-img-12.jpg" class="img-fluid  mt-4"  alt="">
+          <img src="img/product-img-12.jpg" class="img-fluid  mt-4" alt="">
           <div class="card-body">
             <small>Tea, Coffee & Drinks
             </small>
-              <h3>Roast Ground Coffee</h3>
-             
-    
-              <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-                <h6 class="p-1">$18 $24</h6>
-                <div class="icon">
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star-half-stroke"></i>
-                  <span>4.5
-                    </span>
-                </div>
-               
+            <h3>Roast Ground Coffee</h3>
+
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$18 $24</h6>
+              <div class="icon">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+                <span>4.5
+                </span>
               </div>
-               <button class="btn w-100"><i class="fa-solid fa-plus"></i>&nbsp; Add to Cart </button>
-               <div class="count-down d-flex justify-content-between mt-3 m-2">
-                <p> 1101 <br> <span>Days</span> </p>
-                <p> 0 <br> <span>Hours</span></p>
-                <p> 41 <br> <span>Min</span></p>
-                <p> 2 <br> <span>Sec</span></p>
+
+            </div>
+            <button class="btn w-100"><i class="fa-solid fa-plus"></i>&nbsp; Add to Cart </button>
+            <div class="count-down d-flex justify-content-between mt-3 m-2">
+              <p> 1101 <br> <span>Days</span> </p>
+              <p> 0 <br> <span>Hours</span></p>
+              <p> 41 <br> <span>Min</span></p>
+              <p> 2 <br> <span>Sec</span></p>
             </div>
           </div>
         </div>
       </div>
       <div class="col-sm-12 col-md-3">
         <div class="card h-100 ">
-          <img src="img/product-img-13.jpg" class="img-fluid  mt-4"  alt="">
+          <img src="img/product-img-13.jpg" class="img-fluid  mt-4" alt="">
           <div class="card-body">
             <small>Tea, Coffee & Drinks
             </small>
-              <h3>Roast Ground Coffee</h3>
-             
-    
-              <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
-                <h6 class="p-1">$18 $24</h6>
-                <div class="icon">
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star-half-stroke"></i>
-                  <span>4.5
-                    </span>
-                </div>
-               
+            <h3>Roast Ground Coffee</h3>
+
+
+            <div class="price-btn d-flex  justify-content-between align-items-center mt-3">
+              <h6 class="p-1">$18 $24</h6>
+              <div class="icon">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+                <span>4.5
+                </span>
               </div>
-               <button class="btn w-100"><i class="fa-solid fa-plus"></i>&nbsp; Add to Cart </button>
-               <div class="count-down d-flex justify-content-between mt-3 m-2">
-                <p> 1101 <br> <span>Days</span> </p>
-                <p> 0 <br> <span>Hours</span></p>
-                <p> 41 <br> <span>Min</span></p>
-                <p> 2 <br> <span>Sec</span></p>
+
+            </div>
+            <button class="btn w-100"><i class="fa-solid fa-plus"></i>&nbsp; Add to Cart </button>
+            <div class="count-down d-flex justify-content-between mt-3 m-2">
+              <p> 1101 <br> <span>Days</span> </p>
+              <p> 0 <br> <span>Hours</span></p>
+              <p> 41 <br> <span>Min</span></p>
+              <p> 2 <br> <span>Sec</span></p>
             </div>
           </div>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- benefit-section -->
+
+  <section id="benefit-section" class="m-5">
+
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="benefit-content">
+          <div class="icon mb-2">
+            <i class="fa-regular fa-clock"></i>
+          </div>
+          <h3>10 minute grocery now</h3>
+          <p>Get your order delivered to your doorstep at the earliest from FreshCart pickup stores near you.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="benefit-content">
+          <div class="icon mb-2"><i class="fa-solid fa-gift"></i></div>
+          <h3>Best Prices & Offers</h3>
+          <p>Cheaper prices than your local supermarket, great cashback offers to top it off. Get best pricess & offers.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="benefit-content">
+          <div class="icon mb-2"><i class="fa-solid fa-box-open"></i></div>
+          <h3>Wide Assortment</h3>
+          <p>Choose from 5000+ products across food, personal care, household, bakery, veg and non-veg & other
+            categories.</p>
+        </div>
+      </div>
+      <div class=" col-lg-3 col-md-6 col-sm-12">
+        <div class="benefit-content">
+          <div class="icon mb-2"><i class="fa-solid fa-rotate"></i></div>
+          <h3>Easy Returns</h3>
+          <p>Not satisfied with a product? Return it at the doorstep & get a refund within hours. No questions asked
+            policy .</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer id="footer" class="px-5 py-3">
+
+    <div class="row g-4">
+      <div class="col-lg-2 col-md-6 col-sm-6">
+        <h6>Categories</h6>
+        <ul>
+          <li>Vegetables & Fruits</li>
+          <li>Breakfast & instant food</li>
+          <li>Bakery & Biscuits</li>
+          <li>Atta, rice & dal</li>
+          <li>Sauces & spreads</li>
+          <li>Organic & gourmet</li>
+          <li>Baby care</li>
+          <li>Cleaning essentials</li>
+          <li>Personal care</li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6 col-sm-6 mt-5">
+        <ul class="mt-4">
+          <li> Dairy, bread & eggs</li>
+          <li> Cold drinks & juices</li>
+          <li> Tea, coffee & drinks</li>
+          <li> Masala, oil & more</li>
+          <li> Chicken, meat & fish</li>
+          <li> Paan corner</li>
+          <li> Pharma & wellness</li>
+          <li> Home & office</li>
+          <li> Pet care</li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-sm-6">
+        <h6>Get to know us
+        </h6>
+        <ul>
+          <li>Company</li>
+          <li>About</li>
+          <li>Blog</li>
+          <li>Help Center</li>
+          <li>Our Value</li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-sm-6">
+        <h6>For Consumers</h6>
+        <ul>
+          <li> Payments</li>
+          <li>Shipping</li>
+          <li>Product Returns</li>
+          <li>FAQ</li>
+          <li>Shop Checkout</li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-sm-6">
+        <h6>Become a Shopper</h6>
+        <ul>
+          <li>Shopper Opportunities</li>
+          <li>Become a Shopper</li>
+          <li>Earnings</li>
+          <li>Ideas & Guides</li>
+          <li>New Retailers</li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 col-sm-6">
+        <h6>Freshcart programs</h6>
+        <ul>
+          <li>Freshcart programs</li>
+          <li>Gift Cards</li>
+          <li>Promos & Coupons</li>
+          <li>Freshcart Ads</li>
+          <li>Careers</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="row align-items-center gy-3">
+      <div class="col-lg-5 text-center text-lg-start">
+        <div
+          class="d-flex flex-column flex-md-row g-3 justify-content-center align-items-center justify-content-lg-start gap-md-4 logo">
+          <h6>Payment Partners</h6>
+          <div class="d-flex flex-row align-items-center g-3">
+            <img src="img/amazonpay.svg" class="img-fluid" alt="" style="height:30px;">
+            <img src="img/american-express.svg" class="img-fluid" alt="" style="height:30px;">
+            <img src="img/mastercard.svg" class="img-fluid" alt=" " style="height:30px;">
+            <img src="img/paypal.svg" class="img-fluid" alt="" style="height:30px;">
+            <img src="img/visa.svg" class="img-fluid" alt="" style="height:30px;">
+          </div>
+        </div>
+
+      </div>
+      <div class="col-lg-7 text-center text-lg-end">
+        <div
+          class="d-flex flex-column flex-md-row g-3 justify-content-center align-items-center justify-content-lg-end gap-md-4">
+          <h6>Get deliveries with FreshCart</h6>
+          <div class="d-flex flex-row align-items-center g-3">
+            <img src="img/appstore-btn.svg" class="img-fluid mx-2" alt="" style="height: 40px;">
+            <img src="img/googleplay-btn.svg" class="img-fluid" alt="" style="height: 40px;">
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+
+
+
+    <hr>
+
+    <div class="row align-items-center footer-bottom">
+      <div class="col-md-8">
+        <p>© 2025 FreshCart bootstrap 5 eCommerce HTML Template.</p>
+      </div>
+      <div class="col-md-4">
+        <div class="d-flex justify-content-center justify-content-md-end align-items-center g-3">
+          <p class="me-2">Follow us on</p>
+          <div class="icon d-flex  g-2">
+            <i class="fa-brands fa-facebook-f p-2"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+
+        </div>
+
+
+      </div>
+    </div>
+
+
+  </footer>
 </body>
 
 
