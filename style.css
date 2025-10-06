@@ -141,6 +141,19 @@
 
 /* feature */
 
+#feature .feature-img{
+   
+
+    border: 1px solid rgb(224, 219, 219);
+    border-radius: 10px;
+margin: 1rem 0;
+padding: 1rem 2rem;
+    cursor: pointer;
+    transition: 0.15s ease-in-out;
+}
+#feature .feature-img:hover{
+    border:1px solid  #0aad0a;
+}
 
 /* grocery */
 
